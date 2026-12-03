@@ -246,6 +246,17 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     benefit: null,
   },
   {
+    name: "Tómbola",
+    description:
+      "Sorteos online con ruleta, amigo secreto, equipos y turnos al azar. Cada participante recibe su resultado por correo y nadie puede ver las asignaciones del amigo secreto.",
+    href: "https://tombola.codezun.com",
+    category: "Herramienta web",
+    applicationCategory: "EntertainmentApplication",
+    image: "/portfolio/tombola-icon.svg",
+    featured: false,
+    benefit: null,
+  },
+  {
     name: "Memecoin Plaza",
     description:
       "Precios de meme coins en tiempo real y foro de la comunidad: veinte monedas, gráficos históricos, cuentas y comentarios.",

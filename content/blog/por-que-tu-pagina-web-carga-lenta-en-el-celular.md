@@ -1,5 +1,5 @@
 ---
-title: "Por qué su página web carga lenta en el celular (y cómo arreglarlo)"
+title: "Página web lenta en el celular: 5 causas y cómo arreglarlas"
 description: "Las causas más comunes de que un sitio web cargue lento en el celular, cómo medirlo con herramientas gratuitas y qué se puede corregir en cada caso."
 date: "2026-07-29"
 keywords:

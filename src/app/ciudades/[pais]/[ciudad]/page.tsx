@@ -29,8 +29,12 @@ export async function generateMetadata({
   const { country, city } = found;
 
   return pageMetadata({
-    title: `Desarrollo de software en ${city.name}, ${country.name}`,
-    description: `Sitios web, tiendas online, landing pages, plataformas SaaS y sistemas a medida para negocios en ${city.name}, ${country.name}. Trabajamos de forma 100% remota.`,
+    // "Páginas web" va primero porque es como se busca de verdad
+    // ("paginas web san pedro sula", "sitios web san pedro sula" en Search
+    // Console, 2026-12): "desarrollo de software" casi no tiene búsquedas
+    // locales.
+    title: `Páginas web y software a medida en ${city.name}, ${country.name}`,
+    description: `Diseño de páginas web, tiendas online, landing pages, plataformas SaaS y sistemas a medida para negocios en ${city.name}, ${country.name}. Trabajamos de forma 100% remota.`,
     path: `/ciudades/${country.slug}/${city.slug}`,
   });
 }
@@ -99,7 +103,7 @@ export default async function CiudadPage({
             </span>
 
             <h1 className="mt-4 text-3xl font-bold tracking-tight text-dark sm:text-4xl">
-              Desarrollo de software en {city.name}
+              Páginas web y software a medida en {city.name}
             </h1>
 
             <div className="mt-8 space-y-5 text-lg leading-relaxed text-foreground/70">
